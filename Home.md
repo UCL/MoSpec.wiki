@@ -10,8 +10,6 @@ To gather ideas, suggestions, or sample code to help specify how motion should b
 * Supply examples that are clear in aspects such as: coordinate systems of both image and motion information, forward or backward transformations, timing of motion information with respect to image.
 * For images manipulated in post-processing, it should be possible to trace back to an original clinical image (use DICOM UIDs?)
 
-## Examples of Current Practice
-
-## Other Useful Information
+## Examples of Current Practice and Useful Information
 Blogs by Steve Eddins on [spatial transformations.](https://blogs.mathworks.com/steve/category/spatial-transforms/) 
  
